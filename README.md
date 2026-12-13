@@ -1,7 +1,7 @@
 # RG
 Real Space renormalization group approach to 1D ising model
 #
-This project originally has been created by me in autumn 2019 during intership in INTiBS, PAN, Wrocław under prof. Józef Sznajd supervision, as exercise in use of Wolfram Mathematica and renormalization group thechnics in statistical mechanics. This repository recreates it in C with [CymCalc](https://github.com/MicSier/CymCalc), as a Jupyter notebook for the C kernel of [HJKernel](https://github.com/MicSier/HJKernel).
+This project originally has been created by me in autumn 2019 during intership in INTiBS, PAN, Wrocław under prof. Józef Sznajd supervision, as exercise in use of Wolfram Mathematica and renormalization group approach to statistical mechanics. This repository recreates it in C with [CymCalc](https://github.com/MicSier/CymCalc), as a Jupyter notebook for the C kernel of [HJKernel](https://github.com/MicSier/HJKernel).
 #
 Author gives no guarantees for presented code.
 
@@ -26,7 +26,4 @@ git clone https://github.com/MicSier/HJKernel && cd HJKernel
 cc -o nob nob.c && ./nob install
 ```
 
-Then open `rsrg_ising.ipynb` in JupyterLab from this directory and choose the C kernel. In the first code cell,
-`//%use: gmp` loads GMP, `//%use: cymcalc.h impl=CYMCALC_IMPLEMENTATION` builds CymCalc's implementation once
-(kept in `~/.cache/hjkernel`), and `//%cflags: -I.` lets cells find `cymcalc.h` here. HJKernel's test suite runs
-this notebook when RG is cloned next to it and checks that it reproduces the stored outputs.
+Then just open `rsrg_ising.ipynb` in JupyterLab, ".ipynb" extension is kept so that file is already associated with JupyterLab on your system.
